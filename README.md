@@ -1,14 +1,14 @@
 # Frontend 
 
-Frontend của ứng dụng thương mại điện tử VGear được xây dựng bằng React và TypeScript.
+Frontend of the VGear e-commerce application built with React and TypeScript.
 
-## 🚀 Công nghệ sử dụng
+## 🚀 Technology Stack
 
-- **React 19** - Thư viện UI
-- **TypeScript** - Ngôn ngữ lập trình
+- **React 19** - UI library
+- **TypeScript** - Programming language
 - **Material-UI (MUI)** - Component library
-- **Redux Toolkit** - Quản lý state
-- **React Router** - Điều hướng
+- **Redux Toolkit** - State management
+- **React Router** - Routing
 - **Tailwind CSS** - Styling
 - **Axios** - HTTP client
 - **Formik & Yup** - Form validation
