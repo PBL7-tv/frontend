@@ -12,3 +12,6 @@ Frontend of the VGear e-commerce application built with React and TypeScript.
 - **Tailwind CSS** - Styling
 - **Axios** - HTTP client
 - **Formik & Yup** - Form validation
+  
+## Actor
+<img width="822" height="1010" alt="image" src="https://github.com/user-attachments/assets/de9a2294-8936-40a3-a7dd-21fc4b8a209d" />
