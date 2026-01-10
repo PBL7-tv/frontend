@@ -1,6 +1,6 @@
 # Frontend 
 
-Frontend của ứng dụng thương mại điện tử PBL7, được xây dựng bằng React và TypeScript.
+Frontend của ứng dụng thương mại điện tử VGear được xây dựng bằng React và TypeScript.
 
 ## 🚀 Công nghệ sử dụng
 
